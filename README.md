@@ -1,50 +1,50 @@
-# 🛒 Sistema de Control de Ventas y Compras (Almacenes La Prosperidad)
+# Sales and Inventory Control System
 
-Este proyecto es una aplicación de escritorio desarrollada en Java para gestionar las operaciones diarias de un almacén, incluyendo inventario, ventas, devoluciones y fidelización de clientes. Fue desarrollado como parte del curso de Algoritmia y Programación 2 en la Universidad del Norte.
+**English** · [Español](README.es.md)
 
-## ✨ Funcionalidades Destacadas
+Java desktop app that runs the daily operations of a retail store ("Almacenes La Prosperidad"): inventory, sales, invoicing, returns, loyalty discounts and daily cash reports. Built for the Algorithms and Programming 2 course at Universidad del Norte.
 
-* **Manejo de Bodega y Control de Inventario:**
-    * Registro, consulta, actualización y eliminación de productos.
-    * Cálculo automático del precio de venta (costo + 20% de margen)
-* **Gestión de Ventas y Facturación:**
-    * Registro de transacciones verificando el stock en tiempo real
-    * Generación automática de facturas
-* **Programa de Fidelización (Clientes Frecuentes):**
-    * Asignación de descuentos automáticos basados en el acumulado de compras (10% Regular, 20% V.I.P. > $100.000, 30% Platino > $500.000)
-* **Reportes Diarios:**
-    * Resumen detallado de ventas, devoluciones, compras y el balance de caja
-* **Gestión de Devoluciones:**
-    * Registro de devoluciones con actualización del balance de caja (para reembolsos) y descarte del producto devuelto del inventario
+## Features
 
-## 💻 Tecnologías y Requisitos
+- **Warehouse and inventory:** create, read, update and delete products; sale price computed automatically as cost + 20 % margin.
+- **Sales and invoicing:** sales are checked against stock in real time and invoices are generated automatically.
+- **Loyalty program:** automatic discounts by accumulated purchases (10 % Regular, 20 % VIP above $100,000, 30 % Platinum above $500,000).
+- **Returns:** refunds update the cash balance and the returned product is removed from inventory.
+- **Daily report:** summary of sales, returns, purchases and cash balance.
 
-* **Lenguaje de Programación:** Java.
-* **Entorno de Desarrollo:** Apache NetBeans IDE
-* **Requisitos de Ejecución:** Java Runtime Environment (JRE) / Máquina Virtual de Java (JVM)
+## Tech stack
 
-## 🚀 Cómo Ejecutar el Proyecto
+Java · Swing · Apache NetBeans
 
-1.  **Clonar el repositorio:**
-    ```bash
-    git clone [https://github.com/valeriaflorezs/Control-Ventas-Inventario-Java.git](https://github.com/tu-usuario/control-ventas-inventario-java.git)
-    ```
-2.  **Opción A: Ejecutar el JAR (Recomendado)**
-    Asegúrate de tener Java instalado. Navega a la carpeta principal y ejecuta:
-    ```bash
-    java -jar Lab01_VFS_KBL.jar
-    ```
-3.  **Opción B: Abrir y Compilar en NetBeans**
-    Abre el proyecto en Apache NetBeans IDE y ejecútalo directamente desde el IDE.
+## Getting started
 
-## 📄 Documentación
+```bash
+git clone https://github.com/valeriaflorezs/Control-Ventas-Inventario-Java.git
+cd Control-Ventas-Inventario-Java
+java -jar Lab01_VFS_KBL.jar
+```
 
-Se adjunta la documentación oficial del sistema para referencia técnica y de usuario:
+Or open the project in Apache NetBeans and run it from the IDE.
 
-* [Manual de Usuario](Manual_Usuario_KB_VF.pdf)
-* [Manual de Sistema (Diseño Técnico)](Manual_Sistema_KB_VF.pdf)
+## Documentation
 
-## 👤 Creadoras
+- [User manual](Manual_Usuario_KB_VF.pdf) (Spanish)
+- [System manual](Manual_Sistema_KB_VF.pdf) (Spanish)
 
-Este software fue desarrollado por **Katherin Barrera** y **Valeria Florez**
+## Project structure
 
+```
+Principal.java        # main menu
+manejo_bodega.java    # inventory
+registro_venta.java   # sales
+facturacion.java      # invoicing
+devoluciones.java     # returns
+amigo_frec.java       # loyalty program
+efectivo.java, reporte.java   # cash and daily report
+Lab01_VFS_KBL.jar     # runnable build
+```
+
+## Authors
+
+- **Valeria Florez Sarmiento** · [GitHub](https://github.com/valeriaflorezs)
+- Katherin Barrera López
